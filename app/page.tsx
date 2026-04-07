@@ -78,11 +78,10 @@ export default function LovePage() {
   };
 
   const messages = [
-    'Shiviii — I like us. Plain and simple 💕',
-    'Bandariya, you make regular days easier to show up for 🐵',
+    'Babuuu — I like us. Plain and simple 💕',
+    'Ms 100% Sure, you make regular days easier to show up for 🐵',
     'Chunnu Munnu, you are easy to want next to on a boring day 💖',
     'Even your chaos is kind of mine now, and that is fine by me 😍',
-    "I'm sticking around — no big speech, I mean it 🌹",
     'That is all. For now. 💝',
   ];
 
@@ -164,7 +163,7 @@ export default function LovePage() {
 
             <div className="mb-6 sm:mb-10">
               <p className="font-love-serif text-xs sm:text-sm uppercase tracking-[0.25em] text-rose-400/90 font-medium mb-3">
-                For Shiviii
+                For Ms Faatigu
               </p>
               <h1 className="font-love-serif text-3xl sm:text-5xl md:text-6xl font-semibold bg-gradient-to-r from-rose-600 via-pink-600 to-rose-600 bg-clip-text text-transparent mb-3 sm:mb-5 animate-shimmer leading-[1.15] px-1">
                 Hey 👋
